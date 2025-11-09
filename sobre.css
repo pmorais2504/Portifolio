@@ -1,0 +1,261 @@
+body {
+    margin: 0%;
+    background-color: #191A1A;
+    font-family: 'poppins';
+    display: flex;
+    flex-direction: column;
+  }
+
+
+  
+  
+  .cabeçalho {
+    height: 15vh;
+  
+    background-color: #242424;
+    display: flex;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    padding: 0 30px;
+  }
+  
+  
+  .h1port {
+    color: #838383;
+    margin: 0;
+    padding-left: 8%;
+    padding-right: 10%;
+    font-size: 1.8rem;
+    margin-right: 60px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    display: inline-block;
+  }
+  
+  .h1port:hover {
+    transform: translateY(6px);
+    color: #ea613f;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 60px;
+    color: #bbbbbb;
+  }
+  
+  
+  .menu div {
+    height: 34px;
+    width: 130px;
+    background-color: #ea613f;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.3s;
+  }
+  
+  
+  .menu div a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .btn5 {
+    color: #fff;
+  }
+  
+  .btn1:hover {
+    background-color: #191A1A;
+    box-shadow: 0 0 12px rgba(234, 97, 63, 0.7);
+    transform: scale(1.05);
+    text-decoration: underline;
+    color: #fff;
+  }
+  
+  .btn4,
+  .btn3,
+  .btn2,
+  .btn1 {
+    color: #191A1A;
+  }
+  
+  .btn2:hover,
+  .btn3:hover,
+  .btn4:hover,
+  .btn5:hover {
+    color: #fff;
+    background-color: #191A1A;
+    text-decoration: underline;
+    box-shadow: 0 0 12px rgba(234, 97, 63, 0.7);
+    transform: scale(1.05);
+  }
+  
+  .hr {
+    width: 90%;
+    border: none;
+    border-top: 1px solid #fff;
+  }
+  
+  .h4 {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .h42 {
+    color: #191a1a;
+    text-decoration: none;
+  }
+  .projetos {
+    font-family: 'poppins';
+    color: #fff;
+    text-align: center;
+    font-size: 30px;
+  }
+  .psobre {
+    color: #838383;
+    width: 60%;
+    margin: 40px auto;
+    text-align: center;
+  }
+  footer {
+    background: #222;
+    text-align: center;
+    margin-top: auto;
+  }
+  
+  footer p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+    color: #ffffff;
+    font-family: 'poppins';
+  }
+  .social-links {
+    text-align: center;
+    margin: 20px auto;
+  }
+  
+  .social-links a {
+    color: #fff;
+    margin: 0 15px;
+    font-size: 2rem;
+    transition: 0.3s;
+  }
+  
+  .social-links a:hover {
+    color: #ea613f;
+    transform: scale(1.2);
+  
+  }
+  .foto{
+    width: 600px;
+    height: 300px;
+    display: block;      /* necessário para margin auto */
+    margin: 25px auto;      /* centraliza horizontalmente */
+    max-width: 100%;     /* opcional, para não estourar a div */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(228, 86, 21, 0.7);
+  }
+
+/* ================= Responsividade ================= */
+
+/* Para tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+  .sobremim {
+    flex-direction: column;
+    padding: 40px 50px;
+    gap: 40px;
+  }
+
+  .sobremim .foto img {
+    width: 300px;
+    height: 300px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 40px;
+  }
+
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+/* Para celulares (≤ 768px) */
+@media (max-width: 768px) {
+  .cabeçalho {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .h1port {
+    padding: 0;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+  }
+
+  .sobremim {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .sobremim .info h1 {
+    font-size: 2rem;
+  }
+
+  .sobremim .info p {
+    font-size: 1rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    grid-gap: 25px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .psobre {
+    width: 90%;
+  }
+}
+
+/* Para telas muito pequenas (≤ 480px) */
+@media (max-width: 480px) {
+  .sobremim .foto img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .btn {
+    padding: 8px 20px;
+    font-size: 1.1rem;
+  }
+
+  .skill-card {
+    width: 100px;
+    height: 100px;
+    font-size: 14px;
+  }
+
+  .skill-card i {
+    font-size: 2rem;
+  }
+
+  footer p {
+    font-size: 0.75rem;
+  }
+}
